@@ -63,9 +63,8 @@ How to fix it
 
 Since this service manages one course offering in memory, the cleanest fix is to guard all public read/write operations in EnrollmentService.java with a single lock (e.g., a ReentrantLock or synchronized lock object) so each enroll, drop + Policy B promotion scan, status/prereq update, and getState() snapshot executes atomically.
 
-Would you like me to add thread-safety to EnrollmentService along with a multi-threaded concurrency test (e.g., racing enroll and drop threads verifying capacity and FIFO invariants)?
+Would you like me to add thread-safety to EnrollmentService along with a multi-threaded concurrency test (e.g., racing enroll and drop threads verifying capacity and FIFO invariants)?show me the change before making it directly to the file
 
-show me the change before making it directly to the file
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
 4. Prompt 4: Do the automated tests cover below scenarios? :
@@ -79,7 +78,9 @@ show me the change before making it directly to the file
 5.What pre-requisites have you assumed and how can those be changed? which file?
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------
-6. What if I need a project later that allows students to enroll to course A or B ?What changes do I need to make? How do you decide if course A and course B are independent or mutually exclusive?
+6.Why have you kept the dropped Hash set? What will you do of this information  that they had dropped earlier?
+------------------------------------------------------------
+7. What if I need a project later that allows students to enroll to course A or B ?What changes do I need to make? How do you decide if course A and course B are independent or mutually exclusive?
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------
   
    
