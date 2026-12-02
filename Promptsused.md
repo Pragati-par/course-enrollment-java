@@ -79,8 +79,14 @@ show me the change before making it directly to the file
 5.What pre-requisites have you assumed and how can those be changed? which file?
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------
+6. What if I need a project later that allows students to enroll to course A or B ?What changes do I need to make? How do you decide if course A and course B are independent or mutually exclusive?
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+  
+   
+   Did some independent testing to verify different scenarios like if a candidate is enrolled and then drops ,what is the status.
+   If same candidate enrolls again and now needs to drop,does he/she get enrolled or already dropped status etc
 
-   Did some independent testing to verify different scenarios.
+   
 
 
 
